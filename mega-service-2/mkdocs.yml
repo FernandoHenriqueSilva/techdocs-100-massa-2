@@ -1,0 +1,19 @@
+site_name: "Mega Service 2 - 25MB Document"
+site_description: "Documentação MASSIVA para testes de limite"
+
+nav:
+  - Home: index.md
+  - Architecture: architecture.md
+  - API: api.md
+  - Deployment: deployment.md
+  - Monitoring: monitoring.md
+  - Troubleshooting: troubleshooting.md
+  - Security: security.md
+  - Compliance: compliance.md
+  - Appendix: appendix.md
+
+plugins:
+  - techdocs-core
+
+theme:
+  name: material
